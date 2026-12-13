@@ -216,6 +216,11 @@ function FormatPicker({ items }: { items: GuideItem[] }) {
             </div>
             {format && <ItemBody item={format} />}
             {extras.length > 0 && <GuideDetails items={extras} />}
+            {name === "Stations" && (
+              <Link href="/guide/stations" className="inline-flex min-h-11 items-center rounded-xl bg-secondary px-4 py-2 font-semibold text-secondary-foreground hover:bg-secondary-bright">
+                Stations setup and game recipes
+              </Link>
+            )}
           </TabsContent>
         );
       })}

@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/seo";
 import { LANGUAGES as JYLY_LANGUAGES, PATHS as JYLY_PATHS } from "./(pages)/jyly/content";
+import { recipes as STATIONS_RECIPES } from "./(pages)/guide/stations/content";
 
 // Public, indexable pages only. /download (store redirect), /auth and the
 // sign-in-gated /leagues routes are deliberately left out.
@@ -10,6 +11,8 @@ const paths = [
   "/about/compete",
   "/guide",
   "/guide/players",
+  "/guide/stations",
+  ...STATIONS_RECIPES.map(({ slug }) => `/guide/stations/${slug}`),
   "/jyly",
   "/no/jyly",
   "/team",
