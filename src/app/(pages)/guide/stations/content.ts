@@ -447,8 +447,8 @@ export const recipes: Recipe[] = [
     related: { href: "/guide#formats", label: "Read about the Cornhole event format" },
     screenshot: {
       src: `${SHOTS}/stations_cornhole.webp`,
-      alt: "The Target score settings with target 11, Max laps No limit, Exact score off and Station 1 with 2 putts",
-      caption: "First to 11, two putts a set",
+      alt: "Station 1 opened in the Stations editor: 7 m, 2 putts, 1 point per hit and Escalating scoring, where makes are worth 1, 3, 6 and 10 points",
+      caption: "Two putts a set, escalating scoring",
     },
   },
   {
