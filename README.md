@@ -28,3 +28,15 @@ To learn more about Next.js, take a look at the following resources:
 - [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Contributing
+
+Issues and pull requests are welcome. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+## License
+
+dgputt-web is source available under the [PolyForm Shield License 1.0.0](LICENSE). You may read, use and change the code, but not to provide a product that competes with dgputt. See the license for the details.
+
+The name "dgputt" and the dgputt logo are trademarks of FFD700 AS. They are not covered by the license and may not be used for other apps or services.
+
+Copyright © 2023–2026 FFD700 AS.
