@@ -257,23 +257,23 @@ export const sections: GuideSection[] = [
           rows: [
             [
               "Score",
-              "Play every station once. Highest score wins. Optionally settle an equal score on time.",
+              "Play every station once. Highest score wins. Optionally settle an equal score on time, play against a time limit, or let the makes pick the next station (as in JYLY).",
             ],
             [
               "Target score",
               "Play the stations in order, looping back to S1. When anyone reaches the target, the round ends on that station for everyone. Fewest stations to the target wins. Optional lap limit (1 to 20, or none).",
             ],
             [
-              "HORSE",
-              "Every miss is a letter of the word (HORSE, or your own word up to 10 letters). Spell it and you're out. Stations repeat until one player is left.",
-            ],
-            [
               "Survival",
-              "Like HORSE, with 1 to 5 lives. Keep putting at a station until all its putts are made; every miss costs a life. Optional increasing distance: one station that steps back every time it's played.",
+              "Every miss costs a life: a letter of a word (HORSE, or your own word up to 10 letters) or 1 to 10 lives. Stations repeat until one player is left. Optional increasing distance: one station that steps back every time it's played.",
             ],
             [
               "Time",
               "Every station once, against the clock. Lowest time plus a penalty per missed putt (0 to 30 s) wins. The clock runs per station or continuously for the whole round.",
+            ],
+            [
+              "Gauntlet",
+              "Clear the stations in order, each player on their own. Make the station's putts to move on; a miss can send you back. One way or there and back. Fewest putts wins.",
             ],
           ],
         },

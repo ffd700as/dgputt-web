@@ -57,16 +57,18 @@ export function getStationDistance(
     return `${station.customDistance}${unit}`;
   }
   if (station.distanceIndex != null && station.distanceIndex >= 0) {
-    // distanceIndex maps to distances starting from the lowest
-    // Meters: index 0 = 3m, so distance = index + 3
-    // Feet: index 0 = 10ft, so distance = index + 10
-    if (unit === "ft") {
-      return `${station.distanceIndex + 10}ft`;
-    }
-    return `${station.distanceIndex + 3}m`;
+    const table = unit === "ft" ? STANDARD_FEET : STANDARD_METERS;
+    const value = table[station.distanceIndex];
+    return value == null ? null : `${value}${unit}`;
   }
   return null;
 }
+
+// The app's standard distance list (setting_provider.dart, meterDstFull and
+// feetDstFull). A station's distanceIndex points into it, so index 0 is 4 m
+// or 13 ft. Keep in step with the app.
+const STANDARD_METERS = [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15];
+const STANDARD_FEET = [13, 16, 20, 23, 26, 30, 33, 36, 40, 43, 46, 50];
 
 export function getStationLabel(station: StationDef, index: number): string {
   if (station.labelOverride) return station.labelOverride;

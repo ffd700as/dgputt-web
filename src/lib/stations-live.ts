@@ -94,12 +94,18 @@ export function stationInfo(
 ): StationInfo[] {
   const unit = getDistanceUnit(event);
   return getStations(event).map((s, i) => {
-    const distance = getStationDistance(s, unit);
+    // Standard distances come from the app's list in the viewer's unit, as
+    // the app shows them; only typed (custom) distances are converted.
+    const standard = !s.customDistance && (s.distanceIndex ?? -1) >= 0;
+    const distance = getStationDistance(
+      s,
+      standard ? (displayUnit ?? unit) : unit,
+    );
     return {
       number: `S${i + 1}`,
       description: s.labelOverride?.trim() || `Station ${i + 1}`,
       distance:
-        distance && displayUnit
+        distance && displayUnit && !standard
           ? convertDistance(distance, displayUnit)
           : distance,
       putts: s.putts,
