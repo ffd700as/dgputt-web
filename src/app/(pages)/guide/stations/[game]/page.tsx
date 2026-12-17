@@ -16,9 +16,10 @@ import { DATE_MODIFIED, recipes, type Recipe } from "../content";
 
 const BASE = "/guide/stations";
 
-// Only the recipes in content.ts exist; any other slug is a 404.
-export const dynamicParams = false;
-
+// Only the recipes in content.ts exist; any other slug is a 404 through
+// notFound() below. Don't set dynamicParams = false: on Cloudflare (OpenNext,
+// no incremental cache) the prerendered pages are never served, so every
+// recipe page would 404 in production.
 export function generateStaticParams() {
   return recipes.map(({ slug }) => ({ game: slug }));
 }
