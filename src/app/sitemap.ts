@@ -16,6 +16,7 @@ const paths = [
   "/jyly",
   "/no/jyly",
   "/team",
+  "/news",
   "/contact",
   "/privacy-policy",
   "/delete-account",

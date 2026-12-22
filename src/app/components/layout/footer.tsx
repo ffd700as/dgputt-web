@@ -20,12 +20,18 @@ export default function Footer() {
           <img src="/images/fb.png" alt="facebook" width={32} height={32} />
         </a>
       </div>
-      <div className="flex gap-4">
+      <div className="flex flex-wrap justify-center gap-x-4 px-4">
+        <Link href="/news" className="text-primary underline">
+          News
+        </Link>
+        <Link href="/contact" className="text-primary underline">
+          Contact
+        </Link>
         <Link href="/privacy-policy" className="text-primary underline">
-          Privacy Policy
+          Privacy policy
         </Link>
         <Link href="/delete-account" className="text-primary underline">
-          Delete Account
+          Delete account
         </Link>
       </div>
     </footer>
