@@ -243,6 +243,10 @@ Motion level is **moderate**, and most of it comes from interaction.
 - **Illustrations** follow the same line style as the motif. No photography;
   no 3D, no gradients, no stock illustration packs.
 - **No text inside images**, so pages can be translated later.
+- **News thumbnails are the exception.** Stories on `/news` may use a
+  video's own thumbnail or another picture we have permission to use, even a
+  photo or one with text.
+  Without one, `NewsList` shows a coloured tile for the category.
 
 ---
 

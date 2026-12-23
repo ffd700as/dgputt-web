@@ -22,9 +22,10 @@ import {
 } from "@/app/components/layout/data-source";
 
 const navLinks = [
-  { href: "/about", label: "App Features" },
+  { href: "/about", label: "App features" },
   { href: "/guide", label: "League guide" },
   { href: "/team", label: "Team" },
+  { href: "/news", label: "News" },
   { href: "/contact", label: "Contact" },
 ];
 const liveScoresLink = { href: "/leagues", label: "Live scores" };
@@ -49,7 +50,7 @@ export default function Header() {
         </Link>
 
         {/* Desktop nav - left side */}
-        <nav className="hidden md:flex items-center gap-6 ml-8">
+        <nav className="hidden lg:flex items-center gap-6 ml-8">
           {visibleNavLinks.map((link) => (
             <Link
               key={link.href}
@@ -62,7 +63,7 @@ export default function Header() {
         </nav>
 
         {/* Desktop login/logout - right side */}
-        <div className="hidden md:flex items-center gap-3 ml-auto">
+        <div className="hidden lg:flex items-center gap-3 ml-auto">
           <DataSourceToggle />
           {!loading &&
             (user ? (
@@ -77,7 +78,7 @@ export default function Header() {
         </div>
 
         {/* Mobile menu */}
-        <div className="md:hidden ml-auto">
+        <div className="lg:hidden ml-auto">
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger
               render={

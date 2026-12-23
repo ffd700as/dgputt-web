@@ -1,11 +1,13 @@
 import { AppStoreLinks } from "@/app/components/app-store-links";
 import Reviews from "@/app/components/home/reviews";
+import { NewsList } from "@/app/components/news/news-list";
 import { ScreenshotPreview } from "@/app/components/screenshot-preview";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { JsonLd, pageMetadata } from "@/lib/seo";
 import { softwareApplication } from "@/lib/structured-data";
+import { latestNews } from "./news/content";
 
 export const metadata: Metadata = pageMetadata({
   path: "/",
@@ -84,6 +86,16 @@ export default function Home() {
       </div>
 
       <Reviews />
+
+      <section aria-labelledby="latest-news" className="space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-x-6">
+          <h2 id="latest-news" className="text-3xl tracking-tight sm:text-4xl">Putting news</h2>
+          <Link href="/news" className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4 hover:text-primary">
+            All news
+          </Link>
+        </div>
+        <NewsList items={latestNews(undefined, 3)} heading="h3" className="border-t" />
+      </section>
 
       <section className="flex flex-wrap items-center gap-x-5 gap-y-4 rounded-3xl border bg-card p-5 sm:p-7">
         <Image src="/images/rund_k.png" alt="" width={56} height={56} className="size-14 shrink-0" />
