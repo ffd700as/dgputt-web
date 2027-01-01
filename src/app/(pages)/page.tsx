@@ -13,7 +13,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/",
   title: "dgputt - The Ultimate Disc Golf Putting App",
   description:
-    "Disc golf putting practice app with structured drills, progress tracking, and competitive leagues. Available on iOS and Android.",
+    "Disc golf putting app with games and drills, progress tracking and competitive leagues. Available on iOS and Android.",
 });
 
 const screenshot = {
@@ -35,9 +35,9 @@ export default function Home() {
           </h1>
           <p className="mt-4 max-w-[44ch] text-base leading-relaxed text-pretty text-foreground/80 sm:text-lg">
             Build confidence at the distances that cost you strokes with
-            structured putting drills. Start free with five drills and basic
-            stats. Premium unlocks every game, more detailed progress tracking
-            and the tools to run your own putting league.
+            putting games that give every practice a goal. Start free with five
+            games and basic stats. Premium unlocks every game, more detailed
+            progress tracking and the tools to run your own putting league.
           </p>
           <AppStoreLinks showRatings className="mt-6 grid w-fit max-w-full grid-cols-2 gap-3" />
         </div>

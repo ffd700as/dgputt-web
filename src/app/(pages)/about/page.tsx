@@ -52,7 +52,7 @@ const freeGames: {
   {
     title: "StormPutt",
     summary:
-      "The signature drill. 6 stations at increasing distances, 6 putts per station. A complete putting workout that covers your full range.",
+      "The signature game. 6 stations at increasing distances, 6 putts per station. A complete putting workout that covers your full range.",
     putts: "36",
   },
   {
@@ -156,7 +156,7 @@ export default function AboutPage() {
         <h1>About the dgputt app</h1>
         <p className="text-lg">
           dgputt is a disc golf putting app designed to help players improve
-          through structured drills, progress tracking, course round logging,
+          through putting games, progress tracking, course round logging,
           and competitive leagues. Available on iOS and Android - all you need
           is a basket and ideally 6 putters.
         </p>
@@ -204,7 +204,7 @@ export default function AboutPage() {
       {/* Free Games */}
       <section className="space-y-4 max-w-3xl">
         <h2>Free Games</h2>
-        <p>Five drills available to everyone - no subscription needed.</p>
+        <p>Five games available to everyone - no subscription needed.</p>
         <Accordion>
           {freeGames.map((game) => (
             <AccordionItem key={game.title}>
